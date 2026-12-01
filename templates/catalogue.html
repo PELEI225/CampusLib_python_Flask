@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Catalogue</title>
+</head>
+
+<body>
+
+    <h1>Catalogue</h1>
+
+    <ul>
+        {% for livre in livres %}
+            <li>{{ livre }}</li>
+        {% else %}
+            <li>Aucun livre</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>

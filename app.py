@@ -15,6 +15,13 @@ def detail(identifiant):
 def aide():
     return"Aide campusLid"
 
+@app.get("/catalogue")
+def catalogue():
+    livres = ["Python" , "sQl"]
+    return render_template(
+        "catalogue.html", livres=livres
+    )
+
 
 if __name__ == "__main__":
     app.run(debug=True)
