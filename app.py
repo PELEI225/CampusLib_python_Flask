@@ -1,9 +1,11 @@
 from flask import Flask
+from flask import render_template
 
 app = Flask(__name__)
-@app.route("/")
+
+@app.get("/")
 def accueil():
-    return "Bienvenue dans CampusLib"
+    return render_template("accueil.html")
 
 @app.get("/livres/<int:identifiant>")
 def detail(identifiant):
